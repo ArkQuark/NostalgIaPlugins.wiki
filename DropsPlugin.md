@@ -13,5 +13,5 @@
   New drops from blocks
 
 ### What's added in
-  **Sand** and **Netherrack** has _5%_ to drop a **Quartz**
+  **Sand** and **Netherrack** has _5%_ to drop a **Quartz**<br>
   **Leaves** has _10%_ to drop a **String**
