@@ -1,5 +1,3 @@
-# Grass Plant
-
 ### Author(s)
   Onlypuppy7 (Creator)
   ArkQuark
